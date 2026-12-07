@@ -1,4 +1,4 @@
-<img width="262" height="502" alt="image" src="https://github.com/user-attachments/assets/cacad478-4891-4b60-b680-f63c6f3588b7" /><h1>ExpNo 9: Solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic</h1> 
+<h1>ExpNo 9: Solve Wumpus World Problem using Python demonstrating Inferences from Propositional Logic</h1> 
 <h3>Name: Yash Chhajer V                      </h3>
 <h3>Register Number/Staff Id: 212225040498               </h3>
 <H3>Aim:</H3>
